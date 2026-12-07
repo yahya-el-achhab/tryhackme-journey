@@ -4,7 +4,7 @@ Journal de bord de ma montée en compétences en cybersécurité, mis à jour ch
 
 **Pourquoi ?** Je suis technicien automaticien (BUT GEII). Les automates, réseaux Modbus et systèmes de supervision que je programme sont de plus en plus exposés aux cyberattaques. Je veux comprendre comment les attaquer… pour mieux les protéger.
 
-[![TryHackMe](https://tryhackme-badges.s3.amazonaws.com/yahelachhab128.png)](https://tryhackme.com/p/yahelachhab128)
+[![TryHackMe](https://img.shields.io/badge/TryHackMe-yahelachhab128-212C42?logo=tryhackme&logoColor=white)](https://tryhackme.com/p/yahelachhab128)
 
 ## 📊 Progression
 
