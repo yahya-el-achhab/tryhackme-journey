@@ -12,19 +12,20 @@ Je commence par les bases pour explorer les différents domaines de la cyberséc
 |---|---|
 | Début | 3 décembre 2026 |
 | Parcours en cours | Pre Security |
-| Rooms terminées | 11 |
-| Points | 609 |
-| Niveau | 3 · Top 40 % |
-| Badges | 3 |
-| Meilleure série | 4 jours |
+| Rooms terminées | 19 |
+| Points | 1 143 |
+| Niveau | 4 · Top 30 % |
+| Badges | 4 |
+| Meilleure série | 7 jours |
 
-*Dernière mise à jour : 7 décembre 2026*
+*Dernière mise à jour : 9 décembre 2026*
 
 ## 📅 Journal
 
 | Semaine | Thèmes | Rooms |
 |---|---|---|
 | [Semaine 1](journal/2026-S49.md) (3 → 7 déc.) | Bases de l'informatique, OS, Linux/Windows, réseau client-serveur, cloud, intro attaque/défense | 11 |
+| [Point du 9 déc.](journal/2026-12-09.md) | Ligne de commande Windows, représentation et encodage des données, sécurité des OS, SQL, premiers pas en Python et JavaScript | 8 |
 
 ## 🗺️ Objectifs
 
